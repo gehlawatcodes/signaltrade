@@ -1,0 +1,30 @@
+{
+  "name": "signal-trade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Extract trading signals from any content source and route to executable instruments",
+  "scripts": {
+    "serve": "bun run api/server.ts",
+    "dev": "bun run --watch api/server.ts",
+    "trade": "bun run scripts/trade.ts",
+    "extract": "bun run scripts/extract.ts",
+    "discover": "bun run scripts/discover.ts",
+    "route": "bun run scripts/route.ts",
+    "post": "bun run scripts/post.ts",
+    "status": "bun run scripts/status.ts"
+  },
+  "dependencies": {
+    "@nktkas/hyperliquid": "^0.32.2",
+    "@polymarket/clob-client": "^5.8.1",
+    "@uniswap/sdk-core": "^7.13.0",
+    "@uniswap/v3-sdk": "^3.30.0",
+    "ethers": "5",
+    "viem": "^2.47.10",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.4.0"
+  }
+}

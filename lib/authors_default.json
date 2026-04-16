@@ -1,0 +1,89 @@
+{
+  "CryptoKaleo": {
+    "handle": "CryptoKaleo",
+    "total_signals": 45,
+    "profitable": 28,
+    "win_rate": 0.62,
+    "avg_return_pct": 3.4,
+    "tier": "A",
+    "specialties": [
+      "BTC",
+      "ETH",
+      "majors"
+    ],
+    "notes": "Good on BTC macro calls, avoid alt recommendations",
+    "last_updated": "2026-04-12"
+  },
+  "HsakaTrades": {
+    "handle": "HsakaTrades",
+    "total_signals": 32,
+    "profitable": 18,
+    "win_rate": 0.56,
+    "avg_return_pct": 2.1,
+    "tier": "B",
+    "specialties": [
+      "alts",
+      "momentum"
+    ],
+    "notes": "Good at catching momentum moves",
+    "last_updated": "2026-04-12"
+  },
+  "inversebrah": {
+    "handle": "inversebrah",
+    "total_signals": 15,
+    "profitable": 8,
+    "win_rate": 0.53,
+    "avg_return_pct": 1.8,
+    "tier": "B",
+    "specialties": [
+      "memes",
+      "sentiment"
+    ],
+    "notes": "Contrarian, useful for sentiment gauge",
+    "last_updated": "2026-04-12"
+  },
+  "loomdart": {
+    "handle": "loomdart",
+    "total_signals": 28,
+    "profitable": 17,
+    "win_rate": 0.68,
+    "avg_return_pct": 4.2,
+    "tier": "S",
+    "specialties": [
+      "macro",
+      "oil",
+      "geopolitics"
+    ],
+    "notes": "Strong on macro/geopolitical plays",
+    "last_updated": "2026-04-12"
+  },
+  "MacroAlf": {
+    "handle": "MacroAlf",
+    "total_signals": 22,
+    "profitable": 14,
+    "win_rate": 0.64,
+    "avg_return_pct": 2.8,
+    "tier": "A",
+    "specialties": [
+      "macro",
+      "rates",
+      "DXY"
+    ],
+    "notes": "Professional macro analyst, reliable on big picture",
+    "last_updated": "2026-04-12"
+  },
+  "trader1sz": {
+    "handle": "trader1sz",
+    "total_signals": 18,
+    "profitable": 9,
+    "win_rate": 0.5,
+    "avg_return_pct": 1.5,
+    "tier": "B",
+    "specialties": [
+      "BTC",
+      "geopolitics"
+    ],
+    "notes": "Mixed record, use with caution",
+    "last_updated": "2026-04-12"
+  }
+}
